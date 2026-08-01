@@ -1,19 +1,153 @@
+<h1 align="center">Hi 👋, I'm Pujala Venkata Swathi</h1>
+<h3 align="center">Aspiring Software Engineer | Python Developer | Machine Learning Enthusiast</h3>
 
-# 💫 About Me:
-## 👋 Hi, I'm Pujala Venkata Swathi<br><br>A passionate Computer Science graduate and aspiring Software Engineer with a strong interest in Python, SQL, Machine Learning, and Data Analytics. I enjoy solving real-world problems through coding and continuously improving my technical skills by building practical projects.<br><br>🔭 I’m currently working on **Python, SQL, Data Structures & Algorithms, and Machine Learning projects**<br><br>👯 I’m looking to collaborate on **Python, Machine Learning, Data Analytics, and Open Source projects**<br><br>🤝 I’m looking for help with **Advanced DSA, System Design, and Backend Development**<br><br>🌱 I’m currently learning **Data Structures & Algorithms, Advanced Python, Machine Learning, and SQL Optimization**<br><br>💬 Ask me about **Python, SQL, MySQL, DBMS, OOP, Machine Learning, Deep Learning, and Data Analytics**<br><br>⚡ Fun fact: **I enjoy turning real-world problems into coding solutions and believe that every project teaches something new!**<br><br>📫 Reach me: **pujalavenkataswathi648@gmail.com**<br><br>💼 LinkedIn: ****https://www.linkedin.com/in/pujala-venkata-swathi-257698280/
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pujala-venkata-swathi-257698280/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@pujala venkataswathi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pujalavenkataswathi648@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Swathi1596Srinivas&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Swathi1596Srinivas&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Swathi1596Srinivas&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Python+Developer;Machine+Learning+Enthusiast;SQL+%7C+Data+Analytics+%7C+Problem+Solver" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Swathi1596Srinivas&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🙋‍♀️ About Me
+
+🎓 Computer Science Graduate passionate about building real-world software solutions.
+
+💻 Skilled in **Python, SQL, Machine Learning, Deep Learning, DBMS, and Data Analytics**.
+
+🌱 Currently learning **Advanced Python, Data Structures & Algorithms, SQL Optimization, and Machine Learning**.
+
+🚀 Interested in **Software Development, Artificial Intelligence, and Data Science**.
+
+🤝 Looking to collaborate on **Python, Machine Learning, Open Source, and Data Analytics projects**.
+
+💬 Ask me about **Python, SQL, MySQL, DBMS, OOP, Machine Learning, Deep Learning, and Data Analytics**.
+
+⚡ **Fun Fact:** I enjoy transforming real-world problems into practical software solutions.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/pujala-venkata-swathi-257698280/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:pujalavenkataswathi648@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Swathi1596Srinivas">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+---
+
+# 💻 Tech Stack
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,html,vscode,tensorflow,pytorch,opencv&perline=6"/>
+
+</p>
+
+**Languages**
+- Python
+- SQL
+- HTML
+
+**Databases**
+- MySQL
+- Oracle
+- SQLite
+
+**Libraries & Frameworks**
+- OpenCV
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-Learn
+- TensorFlow
+- PyTorch
+- Keras
+- Streamlit
+
+---
+
+# 🚀 Projects
+
+### 🍽️ Intelligent Vision-Based Food Quality Assessment
+- YOLOv9
+- ResNet-18
+- LSTM
+- Python
+- OpenCV
+- Streamlit
+
+### 📈 Stock Price Trend Prediction
+- Python
+- Machine Learning
+- LSTM
+- Data Visualization
+
+### 🎯 Object Detection
+- Python
+- YOLO
+- OpenCV
+- Deep Learning
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Swathi1596Srinivas&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swathi1596Srinivas&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swathi1596Srinivas&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Swathi1596Srinivas&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swathi1596Srinivas&theme=tokyo-night"/>
+
+</p>
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Swathi1596Srinivas&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</p>
+
+---
+
+## 💡 Quote
+
+> *"Success comes from continuous learning, consistency, and solving real-world problems through technology."*
+
+---
+
+<h3 align="center">
+⭐ Thanks for visiting my profile! ⭐
+</h3>
